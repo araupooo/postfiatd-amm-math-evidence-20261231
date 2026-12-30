@@ -1,0 +1,47 @@
+pinned_commit=0085a1ff885d6a446369cf73a4430f75af22be55
+PASS fee_factor_zero_fee got=1 want=1
+PASS fee_factor_300 got=997/1000 want=997/1000
+PASS fee_factor_1000_1pct got=99/100 want=99/100
+PASS fee_factor_max_1000_is_1pct got=True want=True
+PASS spot_1000_1000 got=1 want=1
+PASS spot_1000_4000 got=4 want=4
+PASS spot_4000_1000 got=1/4 want=1/4
+PASS swap_in_100_into_1000x1000_nofee got=1000/11 want=1000/11
+PASS swap_in_1000_into_1000x1000_nofee got=500 want=500
+PASS swap_in_tiny got=1000000/1000001 want=1000000/1000001
+PASS swap_in_fee_reduces_output got=True want=True
+PASS swap_in_auction_discount_more_output got=True want=True
+PASS invariant_preserved_nofee_amt1 got=4000000 want=4000000
+PASS invariant_grows_with_fee_amt1 got=True want=True
+PASS invariant_preserved_nofee_amt10 got=4000000 want=4000000
+PASS invariant_grows_with_fee_amt10 got=True want=True
+PASS invariant_preserved_nofee_amt100 got=4000000 want=4000000
+PASS invariant_grows_with_fee_amt100 got=True want=True
+PASS invariant_preserved_nofee_amt500 got=4000000 want=4000000
+PASS invariant_grows_with_fee_amt500 got=True want=True
+PASS invariant_preserved_nofee_amt5000 got=4000000 want=4000000
+PASS invariant_grows_with_fee_amt5000 got=True want=True
+PASS price_impact_monotonic got=True want=True
+PASS effective_price_below_spot got=True want=True
+PASS swap_out_inverts_swap_in_fee0 got=250 want=250
+PASS swap_out_inverts_swap_in_fee300 got=250 want=250
+PASS swap_out_inverts_swap_in_fee1000 got=250 want=250
+PASS swap_out_half_pool_nofee got=1000 want=1000
+PASS swap_in_output_below_reserve got=True want=True
+PASS lp_initial_100x400 got=200 want=200
+PASS lp_initial_1000x1000 got=1000 want=1000
+PASS lp_initial_9x16 got=12 want=12
+PASS lp_deposit_proportional got=100 want=100
+PASS lp_deposit_10pct_pool got=50 want=50
+PASS lp_redeem_10pct_side1 got=100 want=100
+PASS lp_redeem_10pct_side2 got=400 want=400
+PASS lp_roundtrip_balanced got=100 want=100
+PASS lp_single_asset_less_than_balanced got=True want=True
+PASS empty_pool_rejected got=True want=True
+PASS one_sided_pool_rejected got=True want=True
+PASS zero_amount_in_zero_out got=0 want=0
+PASS floor_output_below_exact got=True want=True
+PASS ceil_input_above_exact got=True want=True
+cases=43 passed=43 failed=0
+results_sha256=001a60b8426a58b821a4fb390f1e6532b35c88ae054c18407fce8368f0563481
+HARNESS OK
